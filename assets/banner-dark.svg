@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Homeberry — Life, a little more together.">
+  <defs>
+    
+ <linearGradient id="berry-back" x1=".18" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#CE1B60"/><stop offset="1" stop-color="#610C49"/></linearGradient>
+ <linearGradient id="berry-main" x1=".23" y1="0" x2=".76" y2="1"><stop stop-color="#FF3B67"/><stop offset=".45" stop-color="#E81B4D"/><stop offset="1" stop-color="#990E46"/></linearGradient>
+ <linearGradient id="berry-right" x1=".25" y1="0" x2=".7" y2="1"><stop stop-color="#FF4A72"/><stop offset="1" stop-color="#EE2354"/></linearGradient>
+ <linearGradient id="berry-front" x1=".2" y1="0" x2=".65" y2="1"><stop stop-color="#E91B4B"/><stop offset="1" stop-color="#AC1044"/></linearGradient>
+ <linearGradient id="roof-shadow" x1=".5" y1="0" x2=".5" y2="1"><stop stop-color="#D50D3D"/><stop offset="1" stop-color="#AD1345"/></linearGradient>
+ <linearGradient id="stem-fill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#69254C"/><stop offset="1" stop-color="#4C1039"/></linearGradient>
+ <linearGradient id="leaf-top" x1=".6" y1="0" x2=".3" y2="1"><stop stop-color="#98B521"/><stop offset="1" stop-color="#72961F"/></linearGradient>
+ <linearGradient id="leaf-bottom" x1="1" y1="0" x2="0" y2="1"><stop stop-color="#6E941C"/><stop offset="1" stop-color="#245C23"/></linearGradient>
+ <linearGradient id="leaf-vein" x1="1" y1="0" x2="0" y2="1"><stop stop-color="#AAC32A"/><stop offset="1" stop-color="#8FB320"/></linearGradient>
+ <linearGradient id="ivory" x1=".3" y1="0" x2=".7" y2="1"><stop stop-color="#FFF5E9"/><stop offset="1" stop-color="#FDEDDD"/></linearGradient>
+ <linearGradient id="honey" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#FFA633"/><stop offset="1" stop-color="#FFD27B"/></linearGradient>
+ <linearGradient id="honey-reverse" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#FFAB3B"/><stop offset="1" stop-color="#FFD079"/></linearGradient>
+ <linearGradient id="door-fill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#97134F"/><stop offset="1" stop-color="#5A1544"/></linearGradient>
+ <linearGradient id="shrubs-fill" x1=".3" y1="0" x2=".7" y2="1"><stop stop-color="#8B0E49"/><stop offset="1" stop-color="#650C42"/></linearGradient>
+ <linearGradient id="word-home" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4E0D39"/><stop offset=".6" stop-color="#580D3E"/><stop offset="1" stop-color="#4B0B35"/></linearGradient>
+ <linearGradient id="word-berry" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D40D43"/><stop offset="1" stop-color="#C50D42"/></linearGradient>
+
+    <linearGradient id="hb-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191518"/>
+      <stop offset="100%" stop-color="#241620"/>
+    </linearGradient>
+    <radialGradient id="hb-glow-berry" cx="84%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#E87598" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#E87598" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hb-glow-honey" cx="14%" cy="92%" r="48%">
+      <stop offset="0%" stop-color="#F5B544" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F5B544" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hb-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="rgba(246,240,236,0.10)"/>
+    </pattern>
+    <clipPath id="hb-frame">
+      <rect x="0" y="0" width="1200" height="320" rx="24"/>
+    </clipPath>
+    <linearGradient id="hb-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="white" stop-opacity="0"/>
+      <stop offset="65%" stop-color="white" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="white" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="hb-dots-mask">
+      <rect x="0" y="0" width="1200" height="320" fill="url(#hb-fade)"/>
+    </mask>
+  </defs>
+
+  <g clip-path="url(#hb-frame)">
+    <rect width="1200" height="320" fill="url(#hb-bg)"/>
+    <rect width="1200" height="320" fill="url(#hb-glow-berry)"/>
+    <rect width="1200" height="320" fill="url(#hb-glow-honey)"/>
+    <rect width="1200" height="320" fill="url(#hb-dots)" mask="url(#hb-dots-mask)"/>
+
+    <!-- Icon Card -->
+    <rect x="64" y="64" width="192" height="192" rx="44" fill="#271E24" stroke="#43343E" stroke-width="1.5"/>
+    <g transform="translate(86, 86) scale(0.205) translate(-408, -56)">
+      <g id="berry-symbol">
+ <g id="stem"><path fill="url(#stem-fill)" d="M769 270 C770 222 751 170 729 150 C712 134 688 143 680 160 C675 171 681 183 690 190 C725 216 741 242 745 262 Z"/></g>
+ <g id="rear-berry-lobes" fill="url(#berry-back)"><path d="M543 357 C484 376 456 427 459 484 C462 527 479 555 510 578 L618 536 L625 399 Z"/><path d="M990 359 C1042 381 1071 426 1071 475 C1070 522 1050 559 1021 578 L913 530 L906 403 Z"/></g>
+ <g id="upper-berry"><path fill="url(#berry-main)" d="M768 270 C720 237 667 231 621 251 C571 271 533 312 529 362 C525 411 554 454 611 489 L922 489 C973 456 1003 415 1002 369 C1000 316 965 277 914 259 C857 239 811 249 768 270 Z"/><path fill="url(#roof-shadow)" d="M768 270 C814 321 853 386 984 429 C969 452 947 474 922 489 L611 489 L592 476 C658 403 709 328 768 270 Z"/><path fill="url(#berry-right)" d="M768 270 C811 249 857 239 914 259 C965 277 1000 316 1002 369 C1003 390 996 411 984 429 C886 397 829 336 768 270 Z"/></g>
+ <g id="lower-berry"><path fill="url(#berry-front)" d="M611 488 C563 512 514 539 507 580 C494 651 555 717 636 718 H891 C970 718 1034 653 1024 582 C1019 545 969 512 922 488 Z"/></g>
+ <g id="leaf"><path fill="url(#leaf-top)" d="M768 269 C770 201 794 148 843 125 C894 102 940 126 989 142 C980 200 954 239 916 256 C868 277 824 243 768 269 Z"/><path fill="url(#leaf-bottom)" d="M768 269 C811 208 845 187 905 177 C943 171 974 156 989 142 C980 200 954 239 916 256 C868 277 824 243 768 269 Z"/><path fill="url(#leaf-vein)" d="M768 269 C796 203 844 179 902 167 C946 158 969 154 989 142 C972 165 945 173 907 181 C845 193 805 216 768 269 Z"/></g>
+ <g id="berry-highlights" fill="#FF9DAF"><path opacity=".86" d="M583 304 C597 283 621 270 643 268 C658 265 666 274 651 285 C634 295 620 306 603 321 C585 335 571 325 583 304 Z"/><ellipse opacity=".65" cx="579.5" cy="350.5" rx="12.5" ry="10.5" transform="rotate(-35 579.5 350.5)"/></g>
+ <g id="house"><path id="house-wall" fill="url(#ivory)" d="M609 718 V499 Q609 490 616 484 L757 367 Q768 357 779 367 L917 484 Q925 490 925 499 V718 Z"/>
+  <g id="window" stroke="#FFF8E9" stroke-width="1.2"><rect x="718" y="434" width="46" height="46" rx="15" fill="url(#honey)"/><rect x="773" y="434" width="46" height="46" rx="15" fill="url(#honey-reverse)"/><rect x="718" y="488" width="46" height="46" rx="15" fill="url(#honey-reverse)"/><rect x="773" y="488" width="46" height="46" rx="15" fill="url(#honey)"/></g>
+  <path id="arched-door" fill="url(#door-fill)" d="M713 718 V621 C713 590 737 565 768 565 C799 565 823 590 823 621 V718 Z"/><circle id="door-knob" cx="796" cy="638.5" r="10.5" fill="#FFF2DC"/>
+ </g>
+ <g id="shrubs" fill="url(#shrubs-fill)"><path d="M537 672 C543 640 568 617 598 617 C626 617 649 638 655 665 C680 663 699 685 697 718 H636 C599 718 565 700 537 672 Z"/><path d="M839 718 C836 690 857 666 881 665 C887 637 908 617 938 617 C967 617 990 639 997 669 C970 699 934 718 891 718 Z"/></g>
+</g>
+
+    </g>
+
+    <!-- Kicker pill -->
+    <rect x="296" y="66" width="248" height="30" rx="15" fill="rgba(232,117,152,0.14)" stroke="rgba(232,117,152,0.32)" stroke-width="1"/>
+    <circle cx="314" cy="81" r="4.5" fill="#E87598"/>
+    <text x="328" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F6F0EC">Open-Source Household Sync</text>
+
+    <!-- Wordmark & Tagline -->
+    <text x="296" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#F6F0EC">Home<tspan fill="#E87598">berry</tspan></text>
+    <text x="298" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#B4A5AC">Life, a little more together — offline-first &amp; end-to-end encrypted.</text>
+
+    <!-- Feature Pills -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">
+      <rect x="296" y="218" width="136" height="34" rx="17" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.13)" stroke-width="1"/>
+      <text x="364" y="240" text-anchor="middle" fill="#F6F0EC">Local-First Rust</text>
+
+      <rect x="444" y="218" width="168" height="34" rx="17" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.13)" stroke-width="1"/>
+      <text x="528" y="240" text-anchor="middle" fill="#F6F0EC">Zero-Knowledge Hub</text>
+
+      <rect x="624" y="218" width="140" height="34" rx="17" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.13)" stroke-width="1"/>
+      <text x="694" y="240" text-anchor="middle" fill="#F6F0EC">Blind TLS Relay</text>
+
+      <rect x="776" y="218" width="146" height="34" rx="17" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.13)" stroke-width="1"/>
+      <text x="849" y="240" text-anchor="middle" fill="#F6F0EC">iPhone · iPad · Mac</text>
+    </g>
+
+    <!-- Domain label -->
+    <text x="1136" y="86" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" fill="#B4A5AC">homeberry.app</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="23.25" fill="none" stroke="#3D3239" stroke-width="1.5"/>
+</svg>
